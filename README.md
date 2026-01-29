@@ -1,30 +1,17 @@
-<!-- Header -->
-<br/><h3 align="center"><a href="https://github.com/BlueprintFramework"><code>BlueprintFramework</code></a>/<code>templates</code></h3>
+<h3 align="center"><a href="https://github.com/BlueprintFramework"><code>BlueprintFramework</code></a>/<code>templates</code></h3>
 <p align="center">
   <a href="https://github.com/BlueprintFramework/main">Blueprint</a> <b>·</b>
   <a href="https://blueprint.zip">Website</a> <b>·</b>
   <a href="https://discord.gg/CUwHwv6xRe">Community</a>
 </p>
 
-
-
-<!-- Information -->
-<br/><h2 align="center">ℹ️ Information</h2>
-
+## Information
 Extension templates are made to introduce (potential) developers to Blueprint extensions and allows them to start from an example. This repository is made to keep templates seperate from Blueprint's release files and to easely allow for community-made templates through pull requests and contributions.
 
-
-
-<!-- Usage -->
-<br/><h2 align="center">⌨️ Usage</h2>
-
+## Usage
 Developer extension templates can be used through the `blueprint -init` command. To run this command, you might need to enable **Developer mode** in your Blueprint settings.
 
-
-
-<!-- Templates -->
-<br/><h2 align="center">📘 Templates</h2>
-
+## Templates
 **[Barebones](https://github.com/BlueprintFramework/templates/tree/main/0)**\
 Start from scratch. Provides the minimum amount of files required for creating new extensions.
 
@@ -40,10 +27,7 @@ Example that aims to help you to get a basic understanding of Blueprint's powerf
 **[Console and schedules](https://github.com/BlueprintFramework/templates/tree/main/4)**\
 Basic template that showcases the Blueprint console API.
 
-
-<!-- Contributors -->
-<br/><h2 align="center">👥 Contributors</h2>
-
+## Contributors
 Contributors help shape the future of the Blueprint modding framework. To start contributing you have to [fork this repository](https://github.com/blueprintFramework/templates/fork) and [open a pull request](https://github.com/BlueprintFramework/templates/compare).
 
 <a href="https://github.com/BlueprintFramework/templates/graphs/contributors">
